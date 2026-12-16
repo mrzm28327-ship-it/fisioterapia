@@ -1,0 +1,50 @@
+.pagina-fisioterapeuta {
+    padding: 24px;
+}
+
+.cabecalho-fisioterapeuta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+}
+
+.cabecalho-fisioterapeuta h1 {
+    font-size: 28px;
+    color: #0f766e;
+}
+
+.tabela-fisioterapeuta {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+.tabela-fisioterapeuta th,
+.tabela-fisioterapeuta td {
+    padding: 14px;
+    text-align: left;
+    border-bottom: 1px solid #dee2e6;
+}
+
+.tabela-fisioterapeuta th {
+    background-color: #ccfbf1;
+    color: #115e59;
+}
+
+.tabela-fisioterapeuta tbody tr:hover {
+    background-color: #f0fdfa;
+}
+
+@media (max-width: 600px) {
+    .cabecalho-fisioterapeutas {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .tabela-fisioterapeuta th,
+    .tabela-fisioterapeuta td {
+        padding: 8px;
+        font-size: 13px;
+    }
+}
